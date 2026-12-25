@@ -1,7 +1,7 @@
 {
   "name": "conceal-wallet-cordova",
   "displayName": "Conceal Mobile",
-  "version": "6.1.0",
+  "version": "6.2.0",
   "description": "THE SIMPLEST WAY TO USE CONCEAL – ANYWHERE AND ANY TIME",
   "homepage": "https://github.com/ConcealNetwork/conceal-wallet-cordova",
   "author": {
@@ -43,6 +43,8 @@
     "cordova-plugin-biometric-unlock": "file:cordova-plugins/cordova-plugin-biometric-unlock"
   },
   "overrides": {
-    "@xmldom/xmldom": "0.9.12"
+    "@xmldom/xmldom": "0.9.12",
+    "cross-spawn": "7.1.2",
+    "semver": "7.8.6"
   }
 } 
